@@ -3,27 +3,44 @@ using UnityEngine;
 namespace UR5eScanningBridge
 {
     /// <summary>
-    /// Opens/closes the Robotiq 2F-85 by driving the knuckle joint directly.
-    /// Pure Unity — no ROS. Wire the Open/Close UI buttons to OpenGripper()
-    /// and CloseGripper().
+    /// Opens/closes the Robotiq 2F-85 by driving ALL finger joints together.
+    /// Pure Unity — no ROS, no URDF Importer.
     ///
-    /// Works alongside GripperAttachController: that script watches the same
-    /// knuckle joint angle and grabs/releases Grippable objects, so closing
-    /// via these buttons triggers the grab automatically.
+    /// Unity's URDF import does not implement mimic joints, so only driving
+    /// the left knuckle moves one finger. This script implements the mimic
+    /// in software: every frame, the driven angle is copied to the five
+    /// follower joints with per-joint multipliers (matching the URDF mimic
+    /// tags: knuckles/inner knuckles +1, finger tips -1).
     ///
-    /// Setup:
-    ///   1. Attach to any GameObject.
-    ///   2. Assign the driven knuckle ArticulationBody
-    ///      (robotiq_85_left_knuckle_joint) — or leave empty to auto-find.
-    ///   3. Wire Open button -> OpenGripper(), Close button -> CloseGripper().
+    /// If a finger bends the wrong way after import, flip that joint's
+    /// multiplier sign in the Inspector — importer axis conventions can
+    /// flip signs per joint.
+    ///
+    /// Wire UI buttons to OpenGripper() and CloseGripper().
+    /// Works with GripperAttachController unchanged (it watches the left
+    /// knuckle angle, which this script drives).
     /// </summary>
     public class GripperButtonController : MonoBehaviour
     {
-        [Header("Gripper")]
-        [Tooltip("Driven knuckle ArticulationBody. Auto-found if empty.")]
+        [Header("Driven joint (auto-found if empty)")]
+        [Tooltip("robotiq_85_left_knuckle_joint's ArticulationBody")]
         public ArticulationBody knuckleJoint;
 
-        [Header("Positions (radians)")]
+        [Header("Follower joints (auto-found if empty)")]
+        public ArticulationBody rightKnuckle;
+        public ArticulationBody leftInnerKnuckle;
+        public ArticulationBody rightInnerKnuckle;
+        public ArticulationBody leftFingerTip;
+        public ArticulationBody rightFingerTip;
+
+        [Header("Mimic multipliers (flip signs if a finger bends outward)")]
+        public float rightKnuckleMult = 1f;
+        public float leftInnerMult = 1f;
+        public float rightInnerMult = 1f;
+        public float leftTipMult = -1f;
+        public float rightTipMult = -1f;
+
+        [Header("Positions (radians on driven knuckle)")]
         public float openPosition = 0.0f;
         public float closedPosition = 0.7929f;
 
@@ -33,7 +50,7 @@ namespace UR5eScanningBridge
         public float forceLimit = 10000f;
 
         [Header("Motion")]
-        [Tooltip("How fast the gripper moves toward the target (deg/sec-ish).")]
+        [Tooltip("Gripper speed in degrees/second.")]
         public float speed = 90f;
 
         private float targetDegrees;
@@ -41,49 +58,93 @@ namespace UR5eScanningBridge
 
         void Start()
         {
-            if (knuckleJoint == null)
-                AutoFind();
+            AutoFindMissing();
 
             if (knuckleJoint == null)
             {
-                Debug.LogError("[GripperButtonController] No knuckle joint found.");
+                Debug.LogError("[GripperButtonController] Driven knuckle joint not found.");
                 enabled = false;
                 return;
             }
 
-            ArticulationDrive drive = knuckleJoint.xDrive;
-            drive.stiffness = stiffness;
-            drive.damping = damping;
-            drive.forceLimit = forceLimit;
-            knuckleJoint.xDrive = drive;
+            // Configure drives on every finger joint so they hold position
+            ConfigureDrive(knuckleJoint);
+            ConfigureDrive(rightKnuckle);
+            ConfigureDrive(leftInnerKnuckle);
+            ConfigureDrive(rightInnerKnuckle);
+            ConfigureDrive(leftFingerTip);
+            ConfigureDrive(rightFingerTip);
 
             currentDegrees = knuckleJoint.xDrive.target;
             targetDegrees = currentDegrees;
+
+            int found = CountFound();
+            Debug.Log($"[GripperButtonController] Ready. Driving {found}/6 finger joints." +
+                      (found < 6 ? " Missing joints listed below:" : ""));
+            if (found < 6) LogMissing();
         }
 
-        private void AutoFind()
+        private void AutoFindMissing()
         {
-            ArticulationBody[] bodies = GetComponentsInChildren<ArticulationBody>();
+            // Search under this object first, then the whole scene
+            ArticulationBody[] local = GetComponentsInChildren<ArticulationBody>();
+            ArticulationBody[] all = local.Length > 0 ? local : FindObjectsOfType<ArticulationBody>();
+            // If some are still missing after local search, widen to scene
+            AssignFrom(all);
+            if (CountFound() < 6)
+                AssignFrom(FindObjectsOfType<ArticulationBody>());
+        }
+
+        private void AssignFrom(ArticulationBody[] bodies)
+        {
             foreach (var b in bodies)
             {
-                if (b.name.Contains("robotiq_85_left_knuckle"))
-                {
+                string n = b.name;
+                if (knuckleJoint == null && n.Contains("robotiq_85_left_knuckle"))
                     knuckleJoint = b;
-                    return;
-                }
+                else if (rightKnuckle == null && n.Contains("robotiq_85_right_knuckle"))
+                    rightKnuckle = b;
+                else if (leftInnerKnuckle == null && n.Contains("robotiq_85_left_inner_knuckle"))
+                    leftInnerKnuckle = b;
+                else if (rightInnerKnuckle == null && n.Contains("robotiq_85_right_inner_knuckle"))
+                    rightInnerKnuckle = b;
+                else if (leftFingerTip == null && n.Contains("robotiq_85_left_finger_tip"))
+                    leftFingerTip = b;
+                else if (rightFingerTip == null && n.Contains("robotiq_85_right_finger_tip"))
+                    rightFingerTip = b;
             }
-            // Also try searching the whole scene if not under this object
-            if (knuckleJoint == null)
-            {
-                foreach (var b in FindObjectsOfType<ArticulationBody>())
-                {
-                    if (b.name.Contains("robotiq_85_left_knuckle"))
-                    {
-                        knuckleJoint = b;
-                        return;
-                    }
-                }
-            }
+        }
+
+        private int CountFound()
+        {
+            int c = 0;
+            if (knuckleJoint) c++;
+            if (rightKnuckle) c++;
+            if (leftInnerKnuckle) c++;
+            if (rightInnerKnuckle) c++;
+            if (leftFingerTip) c++;
+            if (rightFingerTip) c++;
+            return c;
+        }
+
+        private void LogMissing()
+        {
+            if (!knuckleJoint) Debug.LogWarning("  missing: left_knuckle (driven)");
+            if (!rightKnuckle) Debug.LogWarning("  missing: right_knuckle");
+            if (!leftInnerKnuckle) Debug.LogWarning("  missing: left_inner_knuckle");
+            if (!rightInnerKnuckle) Debug.LogWarning("  missing: right_inner_knuckle");
+            if (!leftFingerTip) Debug.LogWarning("  missing: left_finger_tip");
+            if (!rightFingerTip) Debug.LogWarning("  missing: right_finger_tip");
+        }
+
+        private void ConfigureDrive(ArticulationBody body)
+        {
+            if (body == null) return;
+            ArticulationDrive drive = body.xDrive;
+            drive.stiffness = stiffness;
+            drive.damping = damping;
+            drive.forceLimit = forceLimit;
+            body.xDrive = drive;
         }
 
         // ─── Public API for buttons ───
@@ -98,16 +159,34 @@ namespace UR5eScanningBridge
             targetDegrees = closedPosition * Mathf.Rad2Deg;
         }
 
+        /// <summary>0 = open, 1 = fully closed. Useful for a slider or analog trigger.</summary>
+        public void SetGripperNormalized(float t)
+        {
+            float radians = Mathf.Lerp(openPosition, closedPosition, Mathf.Clamp01(t));
+            targetDegrees = radians * Mathf.Rad2Deg;
+        }
+
         void Update()
         {
             if (knuckleJoint == null) return;
 
-            // Smoothly move current toward target
             currentDegrees = Mathf.MoveTowards(currentDegrees, targetDegrees, speed * Time.deltaTime);
 
-            ArticulationDrive drive = knuckleJoint.xDrive;
-            drive.target = currentDegrees;
-            knuckleJoint.xDrive = drive;
+            // Driven joint + software mimic to all followers
+            SetTarget(knuckleJoint, currentDegrees);
+            SetTarget(rightKnuckle, currentDegrees * rightKnuckleMult);
+            SetTarget(leftInnerKnuckle, currentDegrees * leftInnerMult);
+            SetTarget(rightInnerKnuckle, currentDegrees * rightInnerMult);
+            SetTarget(leftFingerTip, currentDegrees * leftTipMult);
+            SetTarget(rightFingerTip, currentDegrees * rightTipMult);
+        }
+
+        private void SetTarget(ArticulationBody body, float degrees)
+        {
+            if (body == null) return;
+            ArticulationDrive drive = body.xDrive;
+            drive.target = degrees;
+            body.xDrive = drive;
         }
     }
 }
