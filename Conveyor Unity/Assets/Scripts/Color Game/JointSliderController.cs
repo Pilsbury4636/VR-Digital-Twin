@@ -47,6 +47,10 @@ namespace UR5eScanningBridge
         [Header("Joints (in order: pan, lift, elbow, wrist1, wrist2, wrist3)")]
         public JointSlider[] joints = new JointSlider[6];
 
+        [Header("Motion")]
+        [Tooltip("Max joint speed in degrees/second — lower = smoother, less jitter.")]
+        public float jointSpeed = 60f;
+
         void Start()
         {
             foreach (var j in joints)
@@ -89,7 +93,7 @@ namespace UR5eScanningBridge
             {
                 if (j.joint == null) continue;
                 ArticulationDrive drive = j.joint.xDrive;
-                drive.target = j.currentTarget;
+                drive.target = Mathf.MoveTowards(drive.target, j.currentTarget, jointSpeed * Time.deltaTime);
                 j.joint.xDrive = drive;
             }
         }

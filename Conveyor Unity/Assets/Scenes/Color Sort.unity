@@ -132,7 +132,7 @@ GameObject:
   m_Component:
   - component: {fileID: 678396}
   - component: {fileID: 678397}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -277,9 +277,21 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7691309676725157418, guid: 238e7d44b0a8db54f8a5c86feb145063, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -673822547818888976, guid: 238e7d44b0a8db54f8a5c86feb145063, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 238e7d44b0a8db54f8a5c86feb145063, type: 3}
       propertyPath: m_Name
       value: base
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 238e7d44b0a8db54f8a5c86feb145063, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -546,7 +558,7 @@ GameObject:
   m_Component:
   - component: {fileID: 67593480}
   - component: {fileID: 67593481}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -826,7 +838,7 @@ GameObject:
   m_Component:
   - component: {fileID: 140589305}
   - component: {fileID: 140589306}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -873,7 +885,7 @@ GameObject:
   - component: {fileID: 140768457}
   - component: {fileID: 140768456}
   - component: {fileID: 140768455}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: base
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1283,6 +1295,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: wrist3
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f8e6556d2316643499dbc386c25ea0ea, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1542,7 +1558,7 @@ GameObject:
   m_Component:
   - component: {fileID: 183830731}
   - component: {fileID: 183830732}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1896,6 +1912,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2111294705}
     m_Modifications:
+    - target: {fileID: 1959422982857374064, guid: f455ff78c0b6a974ba76e18884fc0ca6, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 8323107228325964935, guid: f455ff78c0b6a974ba76e18884fc0ca6, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1939,6 +1959,10 @@ PrefabInstance:
     - target: {fileID: 9036954617969229354, guid: f455ff78c0b6a974ba76e18884fc0ca6, type: 3}
       propertyPath: m_Name
       value: wrist2
+      objectReference: {fileID: 0}
+    - target: {fileID: 9036954617969229354, guid: f455ff78c0b6a974ba76e18884fc0ca6, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 2942439432110190942, guid: f455ff78c0b6a974ba76e18884fc0ca6, type: 3}
@@ -2082,7 +2106,7 @@ GameObject:
   m_Component:
   - component: {fileID: 227539420}
   - component: {fileID: 227539421}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2323,6 +2347,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: left_finger
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e4410322c4486174b8febdb918d7d5dc, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2343,7 +2371,7 @@ GameObject:
   m_Component:
   - component: {fileID: 250224052}
   - component: {fileID: 250224053}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2453,7 +2481,7 @@ GameObject:
   - component: {fileID: 262944901}
   - component: {fileID: 262944900}
   - component: {fileID: 262944899}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: robotiq_85_base_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2713,7 +2741,7 @@ GameObject:
   m_Component:
   - component: {fileID: 271587524}
   - component: {fileID: 271587525}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2808,9 +2836,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 643463232583143870, guid: ed06ba5b9a1d39d49a4a19736d195645, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: ed06ba5b9a1d39d49a4a19736d195645, type: 3}
       propertyPath: m_Name
       value: wrist1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ed06ba5b9a1d39d49a4a19736d195645, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3395156790142702738, guid: ed06ba5b9a1d39d49a4a19736d195645, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4167821708840924867, guid: ed06ba5b9a1d39d49a4a19736d195645, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2863,7 +2907,7 @@ GameObject:
   m_Component:
   - component: {fileID: 299622512}
   - component: {fileID: 299622513}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2946,9 +2990,45 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8573721178212244112, guid: 0468ddabd6444274a8fd1841a647ec8b, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -5889133013868404271, guid: 0468ddabd6444274a8fd1841a647ec8b, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -3264070884653567772, guid: 0468ddabd6444274a8fd1841a647ec8b, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0468ddabd6444274a8fd1841a647ec8b, type: 3}
       propertyPath: m_Name
       value: upperarm
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0468ddabd6444274a8fd1841a647ec8b, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3034578771317763581, guid: 0468ddabd6444274a8fd1841a647ec8b, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3730195533562092053, guid: 0468ddabd6444274a8fd1841a647ec8b, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3842953463570523483, guid: 0468ddabd6444274a8fd1841a647ec8b, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5128864487676652889, guid: 0468ddabd6444274a8fd1841a647ec8b, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6311393266954865742, guid: 0468ddabd6444274a8fd1841a647ec8b, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2970,7 +3050,7 @@ GameObject:
   m_Component:
   - component: {fileID: 302450966}
   - component: {fileID: 302450967}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3074,7 +3154,7 @@ GameObject:
   - component: {fileID: 312341254}
   - component: {fileID: 312341253}
   - component: {fileID: 312341252}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: robotiq_85_left_inner_knuckle_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3467,7 +3547,7 @@ GameObject:
   m_Component:
   - component: {fileID: 352628921}
   - component: {fileID: 352628922}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3872,7 +3952,7 @@ GameObject:
   m_Component:
   - component: {fileID: 395786738}
   - component: {fileID: 395786739}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4039,7 +4119,7 @@ GameObject:
   m_Component:
   - component: {fileID: 405979463}
   - component: {fileID: 405979464}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4445,7 +4525,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.0016174316, y: 58.997345}
+  m_AnchoredPosition: {x: 0.0016174316, y: 125}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &432359019
@@ -4580,7 +4660,7 @@ GameObject:
   - component: {fileID: 436464338}
   - component: {fileID: 436464337}
   - component: {fileID: 436464336}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: wrist_1_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5137,6 +5217,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: right_finger
       objectReference: {fileID: 0}
+    - target: {fileID: 458897961480069953, guid: dd8a01fdb726a814c8e8fd2ae3f92b58, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 2231007946543343865, guid: dd8a01fdb726a814c8e8fd2ae3f92b58, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0000018
@@ -5184,6 +5268,10 @@ PrefabInstance:
     - target: {fileID: 2231007946543343865, guid: dd8a01fdb726a814c8e8fd2ae3f92b58, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4956941388988552605, guid: dd8a01fdb726a814c8e8fd2ae3f92b58, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 7091374555336983409, guid: dd8a01fdb726a814c8e8fd2ae3f92b58, type: 3}
@@ -5307,7 +5395,7 @@ GameObject:
   - component: {fileID: 485961281}
   - component: {fileID: 485961280}
   - component: {fileID: 485961279}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: robotiq_85_right_finger_tip_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5443,7 +5531,7 @@ GameObject:
   m_Component:
   - component: {fileID: 500223815}
   - component: {fileID: 500223816}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5855,7 +5943,7 @@ GameObject:
   m_Component:
   - component: {fileID: 547156193}
   - component: {fileID: 547156194}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6067,7 +6155,7 @@ GameObject:
   m_Component:
   - component: {fileID: 588703114}
   - component: {fileID: 588703115}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6277,7 +6365,7 @@ GameObject:
   m_Component:
   - component: {fileID: 593977338}
   - component: {fileID: 593977339}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6423,7 +6511,7 @@ GameObject:
   m_Component:
   - component: {fileID: 608718018}
   - component: {fileID: 608718019}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6997,7 +7085,7 @@ GameObject:
   m_Component:
   - component: {fileID: 648073815}
   - component: {fileID: 648073816}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7146,7 +7234,7 @@ GameObject:
   m_Component:
   - component: {fileID: 662727823}
   - component: {fileID: 662727824}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7536,9 +7624,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1695573417}
     m_Modifications:
+    - target: {fileID: 3438532827621890308, guid: 21055ff271f37d24f8e38791ee5d8646, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 8376795746222047746, guid: 21055ff271f37d24f8e38791ee5d8646, type: 3}
       propertyPath: m_Name
       value: left_finger
+      objectReference: {fileID: 0}
+    - target: {fileID: 8376795746222047746, guid: 21055ff271f37d24f8e38791ee5d8646, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 8714144570966023571, guid: 21055ff271f37d24f8e38791ee5d8646, type: 3}
       propertyPath: m_LocalScale.x
@@ -7707,7 +7803,7 @@ GameObject:
   m_Component:
   - component: {fileID: 715571599}
   - component: {fileID: 715571600}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7869,7 +7965,7 @@ GameObject:
   m_Component:
   - component: {fileID: 723624192}
   - component: {fileID: 723624193}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8123,7 +8219,7 @@ GameObject:
   - component: {fileID: 754710528}
   - component: {fileID: 754710527}
   - component: {fileID: 754710526}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: flange
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8682,7 +8778,7 @@ GameObject:
   m_Component:
   - component: {fileID: 776986616}
   - component: {fileID: 776986617}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8727,7 +8823,7 @@ GameObject:
   m_Component:
   - component: {fileID: 779334798}
   - component: {fileID: 779334799}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8775,7 +8871,7 @@ GameObject:
   - component: {fileID: 779532463}
   - component: {fileID: 779532462}
   - component: {fileID: 779532461}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: robotiq_85_right_inner_knuckle_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8960,6 +9056,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: a05c2aab29e3b6e4f939f97adfe1da47, type: 3}
       propertyPath: m_Name
       value: left_inner_knuckle
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a05c2aab29e3b6e4f939f97adfe1da47, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9267,7 +9367,7 @@ GameObject:
   m_Component:
   - component: {fileID: 809951825}
   - component: {fileID: 809951826}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9672,6 +9772,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: left_inner_knuckle
       objectReference: {fileID: 0}
+    - target: {fileID: 6728495687455122207, guid: 46980b3a44790b6428223a8aa324a750, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8315901014915730624, guid: 46980b3a44790b6428223a8aa324a750, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 1738564051199686721, guid: 46980b3a44790b6428223a8aa324a750, type: 3}
     - {fileID: 4572507056245128979, guid: 46980b3a44790b6428223a8aa324a750, type: 3}
@@ -9816,7 +9924,7 @@ GameObject:
   m_Component:
   - component: {fileID: 874029768}
   - component: {fileID: 874029769}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10115,6 +10223,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: robotiq_base
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bcd7f4e8a4879c4449742de575cdd301, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10241,6 +10353,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: left_finger_tip
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bc26162c4de34a3428b2a11e06d6aba9, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10329,7 +10445,7 @@ GameObject:
   m_Component:
   - component: {fileID: 925064134}
   - component: {fileID: 925064135}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10539,6 +10655,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 662727823}
     m_Modifications:
+    - target: {fileID: 355828021287059552, guid: e4911e91ae42df640af48a2559b7fc74, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 2295453247513483385, guid: e4911e91ae42df640af48a2559b7fc74, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -10582,6 +10702,10 @@ PrefabInstance:
     - target: {fileID: 4419217355984969925, guid: e4911e91ae42df640af48a2559b7fc74, type: 3}
       propertyPath: m_Name
       value: upperarm
+      objectReference: {fileID: 0}
+    - target: {fileID: 4419217355984969925, guid: e4911e91ae42df640af48a2559b7fc74, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 1560539691347560062, guid: e4911e91ae42df640af48a2559b7fc74, type: 3}
@@ -10833,7 +10957,7 @@ GameObject:
   m_Component:
   - component: {fileID: 938919249}
   - component: {fileID: 938919250}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10966,46 +11090,47 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f267c9ccd025cdf4fa2f626fc25badcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  driveStiffness: 100000
-  driveDamping: 10000
+  driveStiffness: 20000
+  driveDamping: 5000
   driveForceLimit: 10000
   joints:
   - label: joint
     joint: {fileID: 1208796257}
-    slider: {fileID: 0}
+    slider: {fileID: 1929465559}
     minAngle: -180
     maxAngle: 180
     currentTarget: 0
   - label: joint
     joint: {fileID: 1712744939}
-    slider: {fileID: 0}
+    slider: {fileID: 222791245}
     minAngle: -180
     maxAngle: 180
     currentTarget: 0
   - label: joint
     joint: {fileID: 1957841234}
-    slider: {fileID: 0}
+    slider: {fileID: 1103862326}
     minAngle: -180
     maxAngle: 180
     currentTarget: 0
   - label: joint
     joint: {fileID: 436464338}
-    slider: {fileID: 0}
+    slider: {fileID: 235542171}
     minAngle: -180
     maxAngle: 180
     currentTarget: 0
   - label: joint
     joint: {fileID: 1625623899}
-    slider: {fileID: 0}
+    slider: {fileID: 1220490527}
     minAngle: -180
     maxAngle: 180
     currentTarget: 0
   - label: joint
     joint: {fileID: 1545170969}
-    slider: {fileID: 0}
+    slider: {fileID: 1818837241}
     minAngle: -180
     maxAngle: 180
     currentTarget: 0
+  jointSpeed: 40
 --- !u!114 &944006117
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11117,9 +11242,41 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -5629553104915142108, guid: 3fda7a3ff137c0d40b268a7afd784670, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -2925538819581272033, guid: 3fda7a3ff137c0d40b268a7afd784670, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -1500782879631489448, guid: 3fda7a3ff137c0d40b268a7afd784670, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -1141912593457203155, guid: 3fda7a3ff137c0d40b268a7afd784670, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -913929471415474529, guid: 3fda7a3ff137c0d40b268a7afd784670, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3fda7a3ff137c0d40b268a7afd784670, type: 3}
       propertyPath: m_Name
       value: forearm
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3fda7a3ff137c0d40b268a7afd784670, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2056094225422413349, guid: 3fda7a3ff137c0d40b268a7afd784670, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8505447451826345678, guid: 3fda7a3ff137c0d40b268a7afd784670, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11247,6 +11404,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: shoulder
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 5e0f43d46dfd0554e9d34d57c402c2fe, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1492412080250824451, guid: 5e0f43d46dfd0554e9d34d57c402c2fe, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4584058417844376562, guid: 5e0f43d46dfd0554e9d34d57c402c2fe, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4842234978959071424, guid: 5e0f43d46dfd0554e9d34d57c402c2fe, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11265,9 +11438,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1556471200}
     m_Modifications:
+    - target: {fileID: 1916218653058246902, guid: 1834500a5732d1e41840958d528720b2, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 2824397583939820734, guid: 1834500a5732d1e41840958d528720b2, type: 3}
       propertyPath: m_Name
       value: robotiq_base
+      objectReference: {fileID: 0}
+    - target: {fileID: 2824397583939820734, guid: 1834500a5732d1e41840958d528720b2, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 3530437228040133295, guid: 1834500a5732d1e41840958d528720b2, type: 3}
       propertyPath: m_LocalScale.x
@@ -11798,7 +11979,7 @@ GameObject:
   m_Component:
   - component: {fileID: 989899006}
   - component: {fileID: 989899007}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12187,7 +12368,7 @@ GameObject:
   - component: {fileID: 1016494839}
   - component: {fileID: 1016494838}
   - component: {fileID: 1016494837}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: robotiq_85_left_knuckle_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13179,7 +13360,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1081561122}
   - component: {fileID: 1081561123}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13548,7 +13729,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1095763504}
   - component: {fileID: 1095763505}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13655,7 +13836,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1102667782}
   - component: {fileID: 1102667783}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13858,7 +14039,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1111222112}
   - component: {fileID: 1111222113}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13902,7 +14083,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1112967488}
   - component: {fileID: 1112967489}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14423,6 +14604,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1404960257}
     m_Modifications:
+    - target: {fileID: 2054532085681335121, guid: ba9e36c494c3243409cedc868417971c, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 3344487897696379789, guid: ba9e36c494c3243409cedc868417971c, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0000008
@@ -14474,6 +14659,10 @@ PrefabInstance:
     - target: {fileID: 5613467643484625552, guid: ba9e36c494c3243409cedc868417971c, type: 3}
       propertyPath: m_Name
       value: right_inner_knuckle
+      objectReference: {fileID: 0}
+    - target: {fileID: 5613467643484625552, guid: ba9e36c494c3243409cedc868417971c, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 7870374135340271590, guid: ba9e36c494c3243409cedc868417971c, type: 3}
@@ -14527,7 +14716,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1170886934}
   - component: {fileID: 1170886935}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14762,7 +14951,7 @@ GameObject:
   - component: {fileID: 1208796257}
   - component: {fileID: 1208796256}
   - component: {fileID: 1208796255}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: shoulder_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14897,6 +15086,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 874029768}
     m_Modifications:
+    - target: {fileID: -9201937877186849461, guid: 5f647c0952c9d524c91935dd7aff50cd, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -8711354140839550644, guid: 5f647c0952c9d524c91935dd7aff50cd, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5f647c0952c9d524c91935dd7aff50cd, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0000004
@@ -14952,6 +15149,14 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 5f647c0952c9d524c91935dd7aff50cd, type: 3}
       propertyPath: m_Name
       value: wrist2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 5f647c0952c9d524c91935dd7aff50cd, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6906608993046687299, guid: 5f647c0952c9d524c91935dd7aff50cd, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15094,7 +15299,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1224146230}
   - component: {fileID: 1224146231}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15468,11 +15673,12 @@ Transform:
   m_GameObject: {fileID: 1246271315}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.0027160645, y: -0.87054443, z: -0.0022964478}
+  m_LocalPosition: {x: -395.7353, y: -327.47, z: -116.645294}
   m_LocalScale: {x: 0.2, y: 0.8803167, z: 0.2}
   m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2006416470}
+  m_Children:
+  - {fileID: 2006416470}
+  m_Father: {fileID: 1350164408}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!136 &1246271317
 CapsuleCollider:
@@ -15557,7 +15763,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1252170206}
   - component: {fileID: 1252170207}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15633,7 +15839,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1260282734}
   - component: {fileID: 1260282735}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15858,7 +16064,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1278907175}
   - component: {fileID: 1278907176}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16015,7 +16221,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1292422695}
   - component: {fileID: 1292422696}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16060,7 +16266,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1298784031}
   - component: {fileID: 1298784032}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16136,7 +16342,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1312020508}
   - component: {fileID: 1312020509}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16183,7 +16389,7 @@ GameObject:
   - component: {fileID: 1318756742}
   - component: {fileID: 1318756741}
   - component: {fileID: 1318756740}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: tool0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16417,9 +16623,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5479671742699087592, guid: 412d1630268883f49810364128b07c2f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 8756175656005388993, guid: 412d1630268883f49810364128b07c2f, type: 3}
       propertyPath: m_Name
       value: left_knuckle
+      objectReference: {fileID: 0}
+    - target: {fileID: 8756175656005388993, guid: 412d1630268883f49810364128b07c2f, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3387230193318335898, guid: 412d1630268883f49810364128b07c2f, type: 3}
@@ -16471,9 +16685,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 271587524}
     m_Modifications:
+    - target: {fileID: 571622264342170636, guid: e1740689f2ee5744eb033b5519531207, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6027678666451013658, guid: e1740689f2ee5744eb033b5519531207, type: 3}
       propertyPath: m_Name
       value: forearm
+      objectReference: {fileID: 0}
+    - target: {fileID: 6027678666451013658, guid: e1740689f2ee5744eb033b5519531207, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 8271809355305807449, guid: e1740689f2ee5744eb033b5519531207, type: 3}
       propertyPath: m_LocalPosition.x
@@ -16809,7 +17031,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1342836662}
   - component: {fileID: 1342836663}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16853,7 +17075,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1348056162}
   - component: {fileID: 1348056163}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16919,7 +17141,7 @@ Transform:
   m_Children:
   - {fileID: 985970715}
   - {fileID: 253533477}
-  - {fileID: 2006416470}
+  - {fileID: 1246271316}
   m_Father: {fileID: 924305985}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1351295328
@@ -17352,7 +17574,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1382114439}
   - component: {fileID: 1382114440}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17434,7 +17656,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1389360612}
   - component: {fileID: 1389360613}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17479,7 +17701,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1404960257}
   - component: {fileID: 1404960258}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17710,6 +17932,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: left_knuckle
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 4a8f3ce776a15b246883717fee2ae603, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17795,7 +18021,7 @@ GameObject:
   - component: {fileID: 1430687422}
   - component: {fileID: 1430687421}
   - component: {fileID: 1430687420}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: robotiq_85_left_finger_tip_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17933,7 +18159,7 @@ GameObject:
   - component: {fileID: 1433007343}
   - component: {fileID: 1433007342}
   - component: {fileID: 1433007341}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: base_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18059,7 +18285,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1433289973}
   - component: {fileID: 1433289974}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18103,7 +18329,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1436024599}
   - component: {fileID: 1436024600}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18180,6 +18406,14 @@ PrefabInstance:
     - target: {fileID: 1127766948196574181, guid: 546533a951df20140baec19b6a4fe63e, type: 3}
       propertyPath: m_Name
       value: wrist3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1127766948196574181, guid: 546533a951df20140baec19b6a4fe63e, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1625349561502928431, guid: 546533a951df20140baec19b6a4fe63e, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 8454986958668752738, guid: 546533a951df20140baec19b6a4fe63e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -18651,7 +18885,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1494636585}
   - component: {fileID: 1494636586}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19256,7 +19490,7 @@ GameObject:
   - component: {fileID: 1545170969}
   - component: {fileID: 1545170968}
   - component: {fileID: 1545170967}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: wrist_3_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19394,7 +19628,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1551447566}
   - component: {fileID: 1551447567}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19439,7 +19673,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1553961490}
   - component: {fileID: 1553961491}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19515,7 +19749,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1556471200}
   - component: {fileID: 1556471201}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19650,6 +19884,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 299622512}
     m_Modifications:
+    - target: {fileID: 1186197013994360969, guid: 8dd5579822e31e84b98143c980677e6d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 5709748955981961649, guid: 8dd5579822e31e84b98143c980677e6d, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0000035
@@ -19701,6 +19939,10 @@ PrefabInstance:
     - target: {fileID: 6830126109796248805, guid: 8dd5579822e31e84b98143c980677e6d, type: 3}
       propertyPath: m_Name
       value: right_finger_tip
+      objectReference: {fileID: 0}
+    - target: {fileID: 6830126109796248805, guid: 8dd5579822e31e84b98143c980677e6d, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 2209196789601102735, guid: 8dd5579822e31e84b98143c980677e6d, type: 3}
@@ -19754,7 +19996,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1563413555}
   - component: {fileID: 1563413556}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19799,7 +20041,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1564799657}
   - component: {fileID: 1564799658}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20079,7 +20321,7 @@ GameObject:
   - component: {fileID: 1587617932}
   - component: {fileID: 1587617931}
   - component: {fileID: 1587617930}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: ft_frame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20232,6 +20474,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 809951825}
     m_Modifications:
+    - target: {fileID: 780139134064833514, guid: 7fc4e59572d499440a3abfe02bd524ab, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 5066394681872301269, guid: 7fc4e59572d499440a3abfe02bd524ab, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -20275,6 +20521,10 @@ PrefabInstance:
     - target: {fileID: 6454623523452628678, guid: 7fc4e59572d499440a3abfe02bd524ab, type: 3}
       propertyPath: m_Name
       value: wrist1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6454623523452628678, guid: 7fc4e59572d499440a3abfe02bd524ab, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6678306427265899766, guid: 7fc4e59572d499440a3abfe02bd524ab, type: 3}
@@ -20328,7 +20578,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1621239238}
   - component: {fileID: 1621239239}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20375,7 +20625,7 @@ GameObject:
   - component: {fileID: 1624791349}
   - component: {fileID: 1624791348}
   - component: {fileID: 1624791347}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: robotiq_85_right_knuckle_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20515,7 +20765,7 @@ GameObject:
   - component: {fileID: 1625623899}
   - component: {fileID: 1625623898}
   - component: {fileID: 1625623897}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: wrist_2_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20652,7 +20902,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1627680884}
   - component: {fileID: 1627680885}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21280,7 +21530,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1683272456}
   - component: {fileID: 1683272457}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21486,7 +21736,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1695573417}
   - component: {fileID: 1695573418}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21534,7 +21784,7 @@ GameObject:
   - component: {fileID: 1697907485}
   - component: {fileID: 1697907484}
   - component: {fileID: 1697907483}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: robotiq_85_right_finger_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21671,7 +21921,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1699026918}
   - component: {fileID: 1699026919}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21716,7 +21966,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1700181004}
   - component: {fileID: 1700181005}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21928,7 +22178,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1708657049}
   - component: {fileID: 1708657050}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22092,7 +22342,7 @@ GameObject:
   - component: {fileID: 1712744939}
   - component: {fileID: 1712744938}
   - component: {fileID: 1712744937}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: upper_arm_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22229,7 +22479,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1717531670}
   - component: {fileID: 1717531671}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22598,7 +22848,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1754353770}
   - component: {fileID: 1754353771}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22641,6 +22891,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1260282734}
     m_Modifications:
+    - target: {fileID: 22397225798469188, guid: 41055c498550bd64fb417771d68774e7, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 1717642229470195731, guid: 41055c498550bd64fb417771d68774e7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -22684,6 +22938,10 @@ PrefabInstance:
     - target: {fileID: 4435178977893249277, guid: 41055c498550bd64fb417771d68774e7, type: 3}
       propertyPath: m_Name
       value: base
+      objectReference: {fileID: 0}
+    - target: {fileID: 4435178977893249277, guid: 41055c498550bd64fb417771d68774e7, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6399286308606124418, guid: 41055c498550bd64fb417771d68774e7, type: 3}
@@ -22740,7 +22998,7 @@ GameObject:
   - component: {fileID: 1759817744}
   - component: {fileID: 1759817743}
   - component: {fileID: 1759817742}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: base_link_inertia
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23031,6 +23289,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: right_knuckle
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 50682dc99998b3e4785aa1e364aae84f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23115,7 +23377,7 @@ GameObject:
   - component: {fileID: 1787522888}
   - component: {fileID: 1787522887}
   - component: {fileID: 1787522886}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Plugins
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23349,7 +23611,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1796964270}
   - component: {fileID: 1796964271}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23596,6 +23858,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: right_finger
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 5cd09c264ecc24e47ba1564fd6f98e5d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23616,7 +23882,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1828102398}
   - component: {fileID: 1828102399}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23759,7 +24025,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1854715692}
   - component: {fileID: 1854715693}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23900,6 +24166,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: right_knuckle
       objectReference: {fileID: 0}
+    - target: {fileID: 765400375820747889, guid: 9815d672ebe4a5d448292da9e1ecd1f9, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4320377608916873412, guid: 9815d672ebe4a5d448292da9e1ecd1f9, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0000008
@@ -23947,6 +24217,10 @@ PrefabInstance:
     - target: {fileID: 4320377608916873412, guid: 9815d672ebe4a5d448292da9e1ecd1f9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8077853252774347330, guid: 9815d672ebe4a5d448292da9e1ecd1f9, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 5385539912144564295, guid: 9815d672ebe4a5d448292da9e1ecd1f9, type: 3}
@@ -24000,7 +24274,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1870651932}
   - component: {fileID: 1870651933}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24095,6 +24369,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: right_inner_knuckle
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d4c4f964bcab881479ed742487ccd6ee, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -24115,7 +24393,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1881811135}
   - component: {fileID: 1881811136}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24252,7 +24530,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1885274889}
   - component: {fileID: 1885274890}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: world
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24852,7 +25130,7 @@ GameObject:
   - component: {fileID: 1957841234}
   - component: {fileID: 1957841233}
   - component: {fileID: 1957841232}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: forearm_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25066,9 +25344,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4143294296955145510, guid: 6a443611f33f9574492767d701311045, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 8298099829478509739, guid: 6a443611f33f9574492767d701311045, type: 3}
       propertyPath: m_Name
       value: left_finger_tip
+      objectReference: {fileID: 0}
+    - target: {fileID: 8298099829478509739, guid: 6a443611f33f9574492767d701311045, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 1513262332901801035, guid: 6a443611f33f9574492767d701311045, type: 3}
@@ -25228,7 +25514,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1978101172}
   - component: {fileID: 1978101173}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25359,7 +25645,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1990118171}
   - component: {fileID: 1990118172}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25403,7 +25689,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1990547496}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: tool attachment
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25499,7 +25785,7 @@ GameObject:
   - component: {fileID: 2006416474}
   - component: {fileID: 2006416473}
   - component: {fileID: 2006416471}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: ur5e_with_gripper
   m_TagString: robot
   m_Icon: {fileID: 0}
@@ -25515,14 +25801,13 @@ Transform:
   m_GameObject: {fileID: 2006416469}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -395.738, y: -326.715, z: -116.643}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -0.013580322, y: 0.9888992, z: 0.011482239}
+  m_LocalScale: {x: 5, y: 1.1359549, z: 5}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1787522885}
   - {fileID: 1885274889}
-  - {fileID: 1246271316}
-  m_Father: {fileID: 1350164408}
+  m_Father: {fileID: 1246271316}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2006416471
 MonoBehaviour:
@@ -25626,6 +25911,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: a2517296faad1ca44976b977fbba5f23, type: 3}
       propertyPath: m_Name
       value: right_finger_tip
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a2517296faad1ca44976b977fbba5f23, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -25747,7 +26036,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2044769183}
   - component: {fileID: 2044769184}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25861,9 +26150,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2571461692136812259, guid: ce16567a808ddf84dbc75e7582b46ca7, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 3771855965556444093, guid: ce16567a808ddf84dbc75e7582b46ca7, type: 3}
       propertyPath: m_Name
       value: shoulder
+      objectReference: {fileID: 0}
+    - target: {fileID: 3771855965556444093, guid: ce16567a808ddf84dbc75e7582b46ca7, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6604112648938909468, guid: ce16567a808ddf84dbc75e7582b46ca7, type: 3}
@@ -25948,7 +26245,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2058693277}
   - component: {fileID: 2058693278}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Collisions
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26186,7 +26483,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2083849202}
   - component: {fileID: 2083849203}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26337,7 +26634,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2104961942}
   - component: {fileID: 2104961943}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26487,7 +26784,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2111294705}
   - component: {fileID: 2111294706}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26804,7 +27101,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2128193996}
   - component: {fileID: 2128193997}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: unnamed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26885,7 +27182,7 @@ GameObject:
   - component: {fileID: 2129255121}
   - component: {fileID: 2129255120}
   - component: {fileID: 2129255119}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: robotiq_85_left_finger_link
   m_TagString: Untagged
   m_Icon: {fileID: 0}
