@@ -112,6 +112,7 @@ public class ROSCameraPublisher : MonoBehaviour
         Debug.Log("color registered");
         ros.RegisterPublisher<RosCameraInfo>(colorInfoTopic);
         Debug.Log("info registered");
+        Debug.Log(UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline?.name ?? "Built-in");
     }
 
     void LateUpdate()
@@ -122,7 +123,7 @@ public class ROSCameraPublisher : MonoBehaviour
         RosTime stamp = GetRosTime();
 
         PublishColor(stamp);
-        if (publishDepth && depthMaterial != null) PublishDepth(stamp);
+        if (publishDepth && depthShader != null) PublishDepth(stamp);
 
         seq++;
     }
@@ -171,20 +172,28 @@ public class ROSCameraPublisher : MonoBehaviour
     void PublishDepth(RosTime stamp)
     {
         RenderTexture prevActive = RenderTexture.active;
+        RenderTexture prevTarget = cam.targetTexture;
+        Color prevBg = cam.backgroundColor;
+        CameraClearFlags prevFlags = cam.clearFlags;
 
-        // The shader converts the depth buffer into linear eye-space metres.
-        Graphics.Blit(null, depthRT, depthMaterial);
+        cam.targetTexture = depthRT;
+        cam.clearFlags = CameraClearFlags.SolidColor;
+        cam.backgroundColor = Color.black;      // background = 0 = invalid
+        cam.RenderWithShader(depthShader, "");
+
+        cam.targetTexture = prevTarget;
+        cam.clearFlags = prevFlags;
+        cam.backgroundColor = prevBg;
 
         RenderTexture.active = depthRT;
         depthTex.ReadPixels(new Rect(0, 0, imageWidth, imageHeight), 0, 0);
         depthTex.Apply();
         RenderTexture.active = prevActive;
 
-        // RealSense publishes 16UC1 in millimetres. Match that so yolo_ros
-        // and RViz interpret the values without special handling.
+        // --- everything below is unchanged ---
         Color[] pixels = depthTex.GetPixels();
         int idx = 0;
-        for (int y = imageHeight - 1; y >= 0; y--)      // flip vertically
+        for (int y = imageHeight - 1; y >= 0; y--)
         {
             for (int x = 0; x < imageWidth; x++)
             {
@@ -194,7 +203,7 @@ public class ROSCameraPublisher : MonoBehaviour
                 if (meters > 0.01f && meters < maxDepthMeters)
                     mm = (ushort)Mathf.RoundToInt(meters * 1000f);
 
-                depthBuffer[idx++] = (byte)(mm & 0xFF);        // little-endian
+                depthBuffer[idx++] = (byte)(mm & 0xFF);
                 depthBuffer[idx++] = (byte)((mm >> 8) & 0xFF);
             }
         }
